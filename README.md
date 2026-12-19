@@ -34,6 +34,7 @@ Revenue by gender, discount users who still spent a lot, top-rated products, shi
 
 **4. Built a Power BI dashboard**
 An interactive dashboard so managers can explore the results without reading code.
+![ Power BI Dashborard](Power%20BI%20image.png)
 
 ## Key Findings
 
